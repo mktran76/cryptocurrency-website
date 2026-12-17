@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>SPA test (T4 equivalent)</title><meta name="robots" content="noindex"></head>
+<body>
+<h1>SPA test (T4 equivalent)</h1>
+<div id="app"></div>
+<script>
+var links = ['spa-a.html', 'spa-b.html', 'spa-c.html'];
+var html = '<ul>';
+for (var i = 0; i < links.length; i++) { html += '<li><a href="' + links[i] + '">' + links[i] + '</a></li>'; }
+document.getElementById('app').innerHTML = html + '</ul>';
+</script>
+</body>
+</html>

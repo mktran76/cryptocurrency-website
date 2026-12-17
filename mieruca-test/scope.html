@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Scope test (T1 equivalent)</title><meta name="robots" content="noindex"></head>
+<body>
+<h1>Scope test (T1 equivalent)</h1>
+<ul>
+<li><a href="page2.html">Page 2 (contains a link to page2-child.html, which must not be retrieved)</a></li>
+<li><a href="/simple-webpage/index.html">Other directory on the same domain</a></li>
+<li><a href="https://blog.mktran76.github.io/">Subdomain (excluded)</a></li>
+<li><a href="https://www.mktran76.github.io/cryptocurrency-website/mieruca-test/www.html">Different www (excluded)</a></li>
+<li><a href="http://mktran76.github.io/cryptocurrency-website/mieruca-test/http.html">Different scheme http (excluded)</a></li>
+<li><a href="javascript:void(0)">javascript: link (excluded)</a></li>
+<li id="js-slot"></li>
+<li><a href="files/sample.pdf">PDF file (included)</a></li>
+<li><a href="not-exist-link.html">Missing page, 404 (included)</a></li>
+<li><a href="/login">Login</a></li>
+<li><a href="/cart/">Cart</a></li>
+<li><a href="/mypage/">My page</a></li>
+<li><a href="/search">Search</a></li>
+<li><a href="deleted-test.html">URL to register and then delete (TC-048)</a></li>
+</ul>
+<script>
+var a = document.createElement('a');
+a.href = 'js-added.html';
+a.textContent = 'Link added by JavaScript (must not be retrieved)';
+document.getElementById('js-slot').appendChild(a);
+</script>
+</body>
+</html>

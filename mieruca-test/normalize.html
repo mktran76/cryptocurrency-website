@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Normalization test</title><meta name="robots" content="noindex"></head>
+<body>
+<h1>Normalization test</h1>
+<ul>
+<li><a href="/cryptocurrency-website/mieruca-test/item.html?utm_source=test&amp;ref=abc">item.html with tracking parameters</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/item.html?ref=xyz">item.html with another parameter (merged with the line above when no parameter is kept)</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/list.html?page=2">list.html?page=2</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/list.html?page=2&amp;sort=new">list.html?page=2&amp;sort=new (sort removed when only page is kept)</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/detail.html?id=5&amp;page=1">detail.html?id=5&amp;page=1</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/detail.html?page=1&amp;id=5">detail.html?page=1&amp;id=5 (same parameters, other order)</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/article.html#section-1">article.html#section-1</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/article.html#section-2">article.html#section-2 (merged, fragment removed)</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/news">news (no trailing slash)</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/news/">news/ (trailing slash, a different URL)</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/dir/">dir/</a></li>
+<li><a href="/cryptocurrency-website/mieruca-test/dir/index.html">dir/index.html (a different URL)</a></li>
+</ul>
+</body>
+</html>
